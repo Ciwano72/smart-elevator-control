@@ -5,7 +5,7 @@ from controller import is_overloaded, is_blocked, next_floor
 
 st.set_page_config(
     page_title="Smart Elevator Control",
-    page_icon="🛗"
+    page_icon="logo.png"
 )
 st.logo("logo.png", size="large")
 st.markdown("""
@@ -132,3 +132,7 @@ if start:
 
     status_display.metric("Betriebsstatus", "Angekommen")
     st.success("Zielstockwerk erreicht!")
+
+st.divider()
+st.caption("© 2026 Jwan Rasul | JR")
+st.caption("Entwickelt von Jwan Rasul")
