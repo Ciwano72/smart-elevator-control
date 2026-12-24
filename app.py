@@ -7,7 +7,15 @@ st.set_page_config(
     page_title="Smart Elevator Control",
     page_icon="🛗"
 )
-
+st.logo("logo.png", size="large")
+st.markdown("""
+<style>
+[data-testid="stLogo"] {
+    height: 48px !important;
+    width: auto !important;
+}
+</style>
+""", unsafe_allow_html=True)
 st.title("🛗 Intelligente Aufzugsteuerung")
 st.caption("Mechatronik & Industrielle Automatisierung")
 st.info("Lernsimulation – keine reale Aufzugsteuerung.")
